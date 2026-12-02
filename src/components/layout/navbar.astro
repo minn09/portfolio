@@ -53,10 +53,10 @@ const navLinks = [
         <a
           href="/"
           aria-current={locale === "es" ? "page" : undefined}
-          class={`inline-flex min-h-11 items-center rounded-sm px-2.5 py-1 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
+          class={`inline-flex min-h-11 items-center rounded-sm border px-2.5 py-1 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
             locale === "es"
-              ? "bg-secondary text-secondary-foreground"
-              : "text-muted-foreground hover:text-foreground"
+              ? "border-foreground font-semibold text-foreground"
+              : "border-transparent text-muted-foreground hover:text-foreground"
           }`}
         >
           ES
@@ -64,10 +64,10 @@ const navLinks = [
         <a
           href="/en"
           aria-current={locale === "en" ? "page" : undefined}
-          class={`inline-flex min-h-11 items-center rounded-sm px-2.5 py-1 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
+          class={`inline-flex min-h-11 items-center rounded-sm border px-2.5 py-1 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
             locale === "en"
-              ? "bg-secondary text-secondary-foreground"
-              : "text-muted-foreground hover:text-foreground"
+              ? "border-foreground font-semibold text-foreground"
+              : "border-transparent text-muted-foreground hover:text-foreground"
           }`}
         >
           EN
@@ -87,14 +87,16 @@ const navLinks = [
         id="menu-btn"
         type="button"
         aria-label="Toggle Menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
         class="flex h-11 w-11 flex-col items-center justify-center gap-1 rounded-sm border border-border bg-background text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:hidden"
       >
         <span
           id="hamburger-line-1"
-          class="h-0.5 w-4 bg-foreground transition-all duration-300"></span>
+          class="h-0.5 w-4 bg-foreground transition-transform duration-300 motion-reduce:transition-none"></span>
         <span
           id="hamburger-line-2"
-          class="h-0.5 w-4 bg-foreground transition-all duration-300"></span>
+          class="h-0.5 w-4 bg-foreground transition-transform duration-300 motion-reduce:transition-none"></span>
       </button>
     </div>
   </nav>
@@ -102,7 +104,9 @@ const navLinks = [
   <!-- Menú desplegable Móvil -->
   <div
     id="mobile-menu"
-    class="pointer-events-none absolute top-16 left-0 w-full -translate-y-2 border-b border-border bg-background/95 px-6 py-6 opacity-0 backdrop-blur-xl transition-all duration-300 ease-in-out md:hidden lg:px-10"
+    inert
+    aria-hidden="true"
+    class="pointer-events-none absolute top-16 left-0 w-full -translate-y-2 border-b border-border bg-background/95 px-6 py-6 opacity-0 backdrop-blur-xl transition-[opacity,transform] duration-300 ease-in-out motion-reduce:transition-none md:hidden lg:px-10"
   >
     <ul class="flex flex-col text-base">
       {
@@ -196,6 +200,9 @@ const navLinks = [
 
   function toggleMenu() {
     isOpen = !isOpen
+    mobileMenu?.toggleAttribute("inert", !isOpen)
+    mobileMenu?.setAttribute("aria-hidden", String(!isOpen))
+    menuBtn?.setAttribute("aria-expanded", String(isOpen))
     if (isOpen) {
       mobileMenu?.classList.remove(
         "opacity-0",
@@ -230,6 +237,13 @@ const navLinks = [
   }
 
   menuBtn?.addEventListener("click", toggleMenu)
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && isOpen) {
+      toggleMenu()
+      menuBtn?.focus()
+    }
+  })
 
   mobileLinks.forEach((link) => {
     link.addEventListener("click", () => {
