@@ -12,6 +12,9 @@ export interface Translations {
     cta: string
     blog: string
     contact: string
+    sections: string
+    menuToggle: string
+    skip: string
   }
   common: {
     roleTitle: string
@@ -55,6 +58,7 @@ export interface Translations {
   }
   skills: {
     title: string
+    description: string
     frontend: string
     backend: string
     tools: string
