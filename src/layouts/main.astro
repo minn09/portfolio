@@ -43,10 +43,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
       href="#main"
       class="fixed top-0 left-0 z-[60] h-px w-px overflow-hidden bg-background text-foreground [clip-path:inset(50%)] focus-visible:h-auto focus-visible:w-auto focus-visible:overflow-visible focus-visible:px-4 focus-visible:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring focus-visible:[clip-path:none]"
     >
-      Skip to content
+      {t.nav.skip}
     </a>
     <Navbar locale={locale} />
-    <main id="main">
+    <main id="main" tabindex="-1">
       <slot />
     </main>
     <Footer locale={locale} />
