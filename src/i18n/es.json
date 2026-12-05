@@ -6,7 +6,10 @@
     "skills": "Habilidades",
     "cta": "Ver proyectos",
     "blog": "Blog",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "sections": "Secciones",
+    "menuToggle": "Abrir o cerrar menú",
+    "skip": "Saltar al contenido"
   },
   "common": {
     "roleTitle": "Desarrollador Frontend",
@@ -50,6 +53,7 @@
   },
   "skills": {
     "title": "Habilidades",
+    "description": "Tecnologías y herramientas que utilizo habitualmente en el desarrollo.",
     "frontend": "Frontend",
     "backend": "Backend",
     "tools": "Herramientas"
@@ -60,7 +64,7 @@
     "email": "Tu email",
     "message": "Tu mensaje",
     "messageHint": "Escribe tu mensaje aquí.",
-    "send": "Enviar mensaje",
+    "send": "Abrir borrador de email",
     "or": "o encuéntrame en",
     "emailSubject": "Contacto desde el portfolio",
     "sending": "Preparando tu mensaje…",
@@ -74,11 +78,11 @@
     "description": "Portfolio de Jonathan Huertas, desarrollador frontend en Lima, Perú. Proyectos y experiencia con React, Next.js y TypeScript."
   },
   "footer": {
-    "copyright": "",
+    "copyright": "Todos los derechos reservados.",
     "dedication": "Hecho con dedicación para conectar tecnología y creatividad.",
     "bio": "Desarrollador frontend construyendo proyectos web con React y Next.js.",
     "contactTitle": "Contacto:",
-    "featuredProjects": "Proyectos Destacados",
+    "featuredProjects": "Proyectos destacados",
     "viewAllProjects": "Ver todos los proyectos"
   }
 }
