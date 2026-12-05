@@ -13,7 +13,9 @@ const t = getTranslations(locale)
 <section id="cases" class="py-16 lg:py-24">
   <div class="mx-auto max-w-[1200px] px-6 lg:px-10">
     <div class="mb-12">
-      <h2 class="text-3xl font-semibold tracking-[-0.03em] lg:text-[3rem]">
+      <h2
+        class="text-3xl font-semibold tracking-[-0.03em] lg:text-[3rem] lg:leading-[1.05]"
+      >
         {t.cases.title}
       </h2>
       <p class="measure mt-4 text-muted-foreground">{t.cases.subtitle}</p>
@@ -25,7 +27,7 @@ const t = getTranslations(locale)
           <article>
             <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <h3 class="text-xl font-semibold text-foreground lg:text-2xl">
+                <h3 class="text-xl font-semibold text-foreground">
                   {locale === "en" ? study.titleEn : study.title}
                 </h3>
                 <p class="mt-2 text-sm text-muted-foreground">
@@ -37,19 +39,19 @@ const t = getTranslations(locale)
             <dl class="mt-8">
               <div class="rule py-6">
                 <dt class="text-xs text-muted-foreground">{t.cases.problem}</dt>
-                <dd class="mt-2 text-sm leading-relaxed text-foreground/90">
+                <dd class="mt-2 text-base leading-relaxed text-foreground/90">
                   {locale === "en" ? study.problemEn : study.problem}
                 </dd>
               </div>
               <div class="rule py-6">
                 <dt class="text-xs text-muted-foreground">{t.cases.action}</dt>
-                <dd class="mt-2 text-sm leading-relaxed text-foreground/90">
+                <dd class="mt-2 text-base leading-relaxed text-foreground/90">
                   {locale === "en" ? study.actionEn : study.action}
                 </dd>
               </div>
               <div class="rule py-6">
                 <dt class="text-xs text-muted-foreground">{t.cases.result}</dt>
-                <dd class="mt-2 text-sm leading-relaxed text-foreground/90">
+                <dd class="mt-2 text-base leading-relaxed text-foreground/90">
                   {locale === "en" ? study.resultEn : study.result}
                 </dd>
               </div>
