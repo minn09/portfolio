@@ -154,6 +154,7 @@
   background-color: var(--foreground);
   color: var(--background);
   --ring: var(--background);
+  --destructive: oklch(0.577 0.245 27.325);
 }
 
 .index-link {

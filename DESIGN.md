@@ -119,7 +119,7 @@ One family: Geist Variable, already installed. Display uses weight 600 with tigh
 
 ## Layout
 
-Content lives in a 12-column grid inside a `1200px` max width, with `24px` inline padding on mobile and `40px` from `lg` up. Section rhythm is `96px` vertical on desktop, `64px` on mobile. The spacing scale is 4pt based: 4/8/16/24/40/64/96. On screens where the grid fits, a sticky index rail occupies the first two columns and content starts at column four; below that width the rail disappears and the existing mobile menu remains the only navigation. Content bleeds to the viewport edges; text and controls stay inside the margins.
+Content lives in a 12-column grid inside a `1200px` max width, with `24px` inline padding on mobile and `40px` from `lg` up. Section rhythm is `96px` vertical on desktop, `64px` on mobile. The spacing scale is 4pt based: 4/8/16/24/40/64/96. On screens where the grid fits, a sticky index rail occupies the first two columns and content starts at column four; below `2xl` the rail disappears and the existing mobile menu remains the only navigation. Content bleeds to the viewport edges; text and controls stay inside the margins.
 
 ## Elevation & Depth
 
@@ -150,7 +150,7 @@ One orchestrated hero entrance: four semantic chunks staggered by 100ms (delays 
 
 ## Accessibility
 
-Contrast is 21:1 for primary text and 7:1 for secondary text on black. Focus indicator is a 2px solid white outline with 2px offset in dark mode, checked against both page and inverted surfaces. Hit areas are at least 44px on touch and 40px on desktop. Keyboard order follows DOM order; the index rail uses native anchors. The skip link is the first focusable element. Headings form one h1 plus nested levels. `prefers-reduced-motion` is honored. Form errors keep a text cue, not color alone.
+Contrast is 21:1 for primary text and 7:1 for secondary text on black. Focus indicator is a 2px solid white outline with 2px offset in dark mode, checked against both page and inverted surfaces. Hit areas are at least 44px on touch and 40px on desktop. Keyboard order follows DOM order; the index rail uses native anchors. The skip link is the first focusable element. Headings form one h1 plus nested levels. `prefers-reduced-motion` is honored. Form errors keep a text cue, not color alone. Inverted blocks remap `--destructive` to the light-context value for readable form errors.
 
 ## Implementation
 
