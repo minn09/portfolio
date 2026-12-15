@@ -15,7 +15,9 @@ const t = getTranslations(locale)
 
 <section id="contact" class="inverted py-16 lg:py-24">
   <div class="mx-auto max-w-[1200px] px-6 lg:px-10">
-    <h2 class="text-3xl font-semibold tracking-[-0.03em] lg:text-[3rem]">
+    <h2
+      class="text-3xl font-semibold tracking-[-0.03em] lg:text-[3rem] lg:leading-[1.05]"
+    >
       {t.contact.title}
     </h2>
 
@@ -90,7 +92,7 @@ const t = getTranslations(locale)
             />
             <p
               id="email-error"
-              class="mt-1.5 hidden text-sm text-background"
+              class="mt-1.5 hidden text-sm text-destructive"
               role="alert"
             >
             </p>
@@ -111,7 +113,7 @@ const t = getTranslations(locale)
             />
             <p
               id="message-error"
-              class="mt-1.5 hidden text-sm text-background"
+              class="mt-1.5 hidden text-sm text-destructive"
               role="alert"
             >
             </p>
@@ -119,7 +121,7 @@ const t = getTranslations(locale)
 
           <Button
             type="submit"
-            className="min-h-11 w-full rounded-sm bg-foreground text-background hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring focus-visible:outline-solid"
+            className="min-h-11 w-full rounded-sm bg-background text-foreground hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring focus-visible:outline-solid"
             data-submit
           >
             {t.contact.send}

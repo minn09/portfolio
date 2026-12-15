@@ -12,6 +12,7 @@ const t = getTranslations(locale)
 const navLinks = [
   { href: "#about", label: t.nav.about },
   { href: "#cases", label: t.nav.cases },
+  { href: "#experience", label: t.experience.title },
   { href: "#projects", label: t.nav.projects },
   { href: "#skills", label: t.nav.skills },
   { href: "#contact", label: t.nav.contact },
@@ -52,6 +53,8 @@ const navLinks = [
       <div class="flex items-center gap-1">
         <a
           href="/"
+          lang="es"
+          hreflang="es"
           aria-current={locale === "es" ? "page" : undefined}
           class={`inline-flex min-h-11 items-center rounded-sm border px-2.5 py-1 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
             locale === "es"
@@ -63,6 +66,8 @@ const navLinks = [
         </a>
         <a
           href="/en"
+          lang="en"
+          hreflang="en"
           aria-current={locale === "en" ? "page" : undefined}
           class={`inline-flex min-h-11 items-center rounded-sm border px-2.5 py-1 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
             locale === "en"
@@ -86,19 +91,21 @@ const navLinks = [
       <button
         id="menu-btn"
         type="button"
-        aria-label="Toggle Menu"
+        aria-label={t.nav.menuToggle}
         aria-expanded="false"
         aria-controls="mobile-menu"
-        class="flex h-11 w-11 flex-col items-center justify-center gap-1 rounded-sm border border-border bg-background text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:hidden"
+        class="flex h-11 w-11 items-center justify-center rounded-sm border border-border bg-background text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:hidden"
       >
-        <span
-          id="hamburger-line-1"
-          class="h-0.5 w-4 bg-foreground transition-transform duration-300 motion-reduce:transition-none"
-        ></span>
-        <span
-          id="hamburger-line-2"
-          class="h-0.5 w-4 bg-foreground transition-transform duration-300 motion-reduce:transition-none"
-        ></span>
+        <span class="relative block h-4 w-4">
+          <span
+            id="hamburger-line-1"
+            class="absolute top-1/2 left-0 h-0.5 w-4 bg-foreground transition-transform duration-300 motion-reduce:transition-none"
+            style="transform: translateY(-3px)"></span>
+          <span
+            id="hamburger-line-2"
+            class="absolute top-1/2 left-0 h-0.5 w-4 bg-foreground transition-transform duration-300 motion-reduce:transition-none"
+            style="transform: translateY(3px)"></span>
+        </span>
       </button>
     </div>
   </nav>
@@ -136,8 +143,10 @@ const navLinks = [
   </div>
 </header>
 
+<!-- DESIGN: index rail columns 1-2 with content at column 4 is still unimplemented. -->
 <nav
-  class="index-rail fixed top-1/2 left-6 z-40 hidden -translate-y-1/2 xl:block"
+  aria-label={t.nav.sections}
+  class="index-rail fixed top-1/2 left-6 z-40 hidden -translate-y-1/2 2xl:block"
 >
   <ul class="flex flex-col gap-1">
     <li>
@@ -217,8 +226,8 @@ const navLinks = [
         "translate-y-0"
       )
       if (line1 && line2) {
-        line1.style.transform = "rotate(45deg) translate(0px, 0px)"
-        line2.style.transform = "rotate(-45deg) translate(0px, 0px)"
+        line1.style.transform = "translateY(0) rotate(45deg)"
+        line2.style.transform = "translateY(0) rotate(-45deg)"
       }
     } else {
       mobileMenu?.classList.add(
@@ -232,8 +241,8 @@ const navLinks = [
         "translate-y-0"
       )
       if (line1 && line2) {
-        line1.style.transform = "translateY(-3.5px)"
-        line2.style.transform = "translateY(3.5px)"
+        line1.style.transform = "translateY(-3px)"
+        line2.style.transform = "translateY(3px)"
       }
     }
   }
