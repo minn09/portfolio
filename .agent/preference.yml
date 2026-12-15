@@ -1,0 +1,11 @@
+delegation:
+  required: true
+
+authorizations:
+  branch: auto
+  commit: auto
+  push: auto
+  pr: auto
+  merge: auto
+  tag: ask
+  release: ask

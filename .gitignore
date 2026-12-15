@@ -24,3 +24,11 @@ pnpm-debug.log*
 
 PLAN-i18n.md
 .atl/
+
+# .agent/ volatile artifacts (source of truth: this file, not .agent/.gitignore)
+.agent/context/repo-state.md
+.agent/specs/
+.agent/notes/
+.agent/pictures/
+.agent/cache/
+.agent/*.log
