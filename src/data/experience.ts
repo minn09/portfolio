@@ -30,13 +30,13 @@ export const experience: Experience[] = [
     period: "Mayo 2025 - Noviembre 2025",
     periodEn: "May 2025 - November 2025",
     highlight:
-      "Mejoré el rendimiento de la aplicación en un 40% optimizando el renderizado y la gestión del estado.",
+      "Reduje el tiempo de inicio de la app de unos 5 s a unos 2 s optimizando el renderizado y la gestión del estado.",
     highlightEn:
-      "Improved application performance by 40% through rendering and state management optimization.",
+      "Reduced app startup time from about 5 s to about 2 s through rendering and state management optimization.",
     description: [
       "Refactoricé aplicaciones en React y React Native utilizando TypeScript, mejorando la mantenibilidad y reduciendo errores en desarrollo.",
       "Implementé arquitectura modular y patrón MVC, separando responsabilidades en capas claras.",
-      "Mejoré el rendimiento de la aplicación en un 40% mediante optimización de renderizado y gestión eficiente del estado.",
+      "Reduje el tiempo de inicio de la app de unos 5 s a unos 2 s mediante optimización de renderizado y gestión eficiente del estado.",
       "Implementé gestión de estado global con Zustand para mejorar escalabilidad y organización del frontend.",
       "Desarrollé una aplicación web en React que reemplazó catálogos PDF por una plataforma interactiva dinámica.",
       "Integré APIs REST y colaboré en el diseño de endpoints con el equipo backend.",
@@ -45,7 +45,7 @@ export const experience: Experience[] = [
     descriptionEn: [
       "Refactored React and React Native applications using TypeScript, improving maintainability and reducing development errors.",
       "Implemented modular architecture and MVC pattern, separating responsibilities in clear layers.",
-      "Improved application performance by 40% through rendering optimization and efficient state management.",
+      "Reduced app startup time from about 5 s to about 2 s through rendering optimization and efficient state management.",
       "Implemented global state management with Zustand to improve scalability and frontend organization.",
       "Developed a React web application that replaced PDF catalogs with a dynamic interactive platform.",
       "Integrated REST APIs and collaborated with backend team on endpoint design.",

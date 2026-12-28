@@ -1,5 +1,7 @@
 export const skills = {
   frontend: [
+    "React",
+    "React Native",
     "Next.js",
     "TypeScript",
     "Tailwind CSS",
@@ -8,11 +10,6 @@ export const skills = {
     "React Hook Form",
     "Zod",
   ],
-  backend: [
-    "Node.js",
-    "Express",
-    "REST APIs",
-    // Aquí puedes dejar bases de datos o servicios backend básicos si usas
-  ],
-  tools: ["Git", "GitHub", "Vercel"],
+  backend: ["Node.js", "Express", "REST APIs"],
+  tools: ["Git", "GitHub", "Vercel", "Vitest", "Testing Library"],
 }

@@ -25,6 +25,7 @@ export interface Translations {
     headline: string
     primaryCta: string
     secondaryCta: string
+    downloadCv: string
     scroll: string
   }
   about: {
