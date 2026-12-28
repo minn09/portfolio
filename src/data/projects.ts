@@ -12,7 +12,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: "daily-agenda",
-    title: "Daily Agenda",
+    title: "Nozen",
     description:
       "Aplicación fullstack con App Router, estado global en Zustand y motor de búsqueda full-text. Zen Mode, atajos de teclado, temas claro/oscuro y exportación de datos. TypeScript estricto y Biome para mantener la calidad del código. Interfaz minimalista, responsive y con animaciones fluidas.",
     descriptionEn:
@@ -27,6 +27,7 @@ export const projects: Project[] = [
     ],
     featured: true,
     demo: "https://nozen-coral.vercel.app/",
+    github: "https://github.com/minn09/nozen",
   },
   {
     id: "subscription-manager",
@@ -47,6 +48,7 @@ export const projects: Project[] = [
     ],
     featured: true,
     demo: "https://subscription-manager-minn09s-projects.vercel.app/subscriptions",
+    github: "https://github.com/minn09/subscription-manager",
   },
   {
     id: "finance-pilot",
@@ -64,7 +66,8 @@ export const projects: Project[] = [
       "shadcn/ui",
     ],
     featured: true,
-    demo: "https://finance-vert-seven.vercel.app/",
+    demo: "https://vercel-deploy-bice-ten.vercel.app/",
+    github: "https://github.com/minn09/finance",
   },
 ]
 
