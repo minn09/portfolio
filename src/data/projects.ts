@@ -66,7 +66,7 @@ export const projects: Project[] = [
       "shadcn/ui",
     ],
     featured: true,
-    demo: "https://vercel-deploy-bice-ten.vercel.app/",
+    demo: "https://finance-vert-seven.vercel.app/",
     github: "https://github.com/minn09/finance",
   },
 ]
